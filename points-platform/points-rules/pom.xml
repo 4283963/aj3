@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.mall.points</groupId>
+        <artifactId>points-platform</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>points-rules</artifactId>
+    <name>Points Rules - 商户清算规则模块</name>
+    <description>商户清算规则模块：积分倍率、跨店兑换比率、规则引擎匹配</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.mall.points</groupId>
+            <artifactId>points-common</artifactId>
+        </dependency>
+    </dependencies>
+</project>

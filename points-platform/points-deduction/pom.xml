@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.mall.points</groupId>
+        <artifactId>points-platform</artifactId>
+        <version>1.0.0</version>
+    </parent>
+
+    <artifactId>points-deduction</artifactId>
+    <name>Points Deduction - 高并发扣减策略机</name>
+    <description>高并发扣减策略机：分布式锁、乐观锁、幂等控制、对账补偿</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.mall.points</groupId>
+            <artifactId>points-common</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.mall.points</groupId>
+            <artifactId>points-account</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.mall.points</groupId>
+            <artifactId>points-rules</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>com.google.guava</groupId>
+            <artifactId>guava</artifactId>
+        </dependency>
+    </dependencies>
+</project>
